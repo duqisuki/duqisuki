@@ -44,11 +44,11 @@ transform, refraction, chromatic dispersion, Beer–Lambert absorption, frost.
 <td width="50%" valign="top">
 
 #### [🏊 POOLS Co-op](https://github.com/duqisuki/pools-coop)
-Unofficial online co-op mod for **POOLS** (flat and VR). BepInEx 6 IL2CPP plugin that syncs
-players' heads and finger-tracked hands at 60 Hz, footsteps, water, doors and scripted scares over
-Steam P2P. One-command installer with SHA-256 verification.
+Unofficial online co-op mod for **POOLS** (flat and VR). BepInEx 6 IL2CPP plugin in C# that syncs
+heads and finger-tracked hands at 60 Hz, footsteps, water splashes, doors and scripted scares over
+Steam P2P, backed by 246 offline netcode tests and a SHA-256 verified installer.
 
-`C#` `BepInEx` `Unity IL2CPP` `Steamworks P2P`
+**[📦 Latest release](https://github.com/duqisuki/pools-coop/releases)** · `C#` `BepInEx` `Unity IL2CPP` `Steamworks P2P`
 
 </td>
 <td width="50%" valign="top">
@@ -74,6 +74,13 @@ relays traffic over Steam networking: no IP or VPN needed.
 
 </td>
 <td width="50%" valign="top">
+
+#### [🐈 squishhy cats](https://github.com/duqisuki/squishhy-cats)
+Interactive 3D squishy-jelly cat studio in Three.js with 4 high-detail Draco meshes, GPU
+vertex-shader jelly deformation, procedural HDRI studio lighting presets, and 6-language UI.
+
+**[▶ Live demo](https://duqisuki.github.io/squishhy-cats/)** · `Three.js` `WebGL` `GLSL`
+
 </td>
 </tr>
 </table>
